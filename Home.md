@@ -2,7 +2,7 @@
 
 ## Table of contents
 * [Project overview](https://github.com/RemcoKuijpers/NFC_attendance_tracking/wiki/Project-overview)
-* [Gui](https://github.com/RemcoKuijpers/NFC_attendance_tracking/wiki/Gui-(main-program))
+* [Gui](https://github.com/RemcoKuijpers/NFC_attendance_tracking/wiki/Gui)
 * [Logger class](https://github.com/RemcoKuijpers/NFC_attendance_tracking/wiki/Logger)
 * [Reader class](https://github.com/RemcoKuijpers/NFC_attendance_tracking/wiki/Reader)
 * [Database class](https://github.com/RemcoKuijpers/NFC_attendance_tracking/wiki/Database)
