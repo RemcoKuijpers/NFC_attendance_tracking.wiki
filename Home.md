@@ -1,7 +1,7 @@
 # Welcome to the NFC_attendance_tracking wiki!
 
 ## Table of contents
-* Gui
+* Gui (Main program)
 * Logger
 * Reader
 * Database
