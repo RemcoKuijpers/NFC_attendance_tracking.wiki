@@ -1,1 +1,5 @@
 # Reader
+## Introduction
+The reader is used for getting information out of the NFC cards. A [NFC card reader](https://www.acs.com.hk/en/products/3/acr122u-usb-nfc-reader/) is used to read the NFC cards. The [smartcard](https://pyscard.sourceforge.io/) Python module is used to interface the [NFC card reader](https://www.acs.com.hk/en/products/3/acr122u-usb-nfc-reader/) with Python.
+## Logger Class
+The Reader python class that's in the file [Reader.py](https://github.com/RemcoKuijpers/NFC_attendance_tracking/blob/master/Reader.py) contains methods to handle all the communication with the [NFC card reader](https://www.acs.com.hk/en/products/3/acr122u-usb-nfc-reader/). The reader class has the method getUID() to get the ID of the card that's currently on the NFC card reader. The reader class also contains a method that gives you the information about the NFC cards that you're using. To use this getCardInfo() method you'll have to place a NFC tag on the card reader.
