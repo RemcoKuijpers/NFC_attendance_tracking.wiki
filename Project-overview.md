@@ -1,6 +1,6 @@
 # Project overview
 ## Main flowchart
-
+![Alt text](https://github.com/RemcoKuijpers/NFC_attendance_tracking/blob/master/Images/NFC_overview.jpg)
 ## File structure
 ```
 tree --dirsfirst
